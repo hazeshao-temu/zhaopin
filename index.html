@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>招品图片集合页 · 全托表 309 品</title>
+<title>男士Chino长裤招品合集-1130</title>
 <style>
 *{box-sizing:border-box}
 :root{
@@ -185,6 +185,12 @@ main{max-width:1560px;margin:0 auto;padding:18px 22px 60px}
   .tt span{display:none}
   .res{display:none}
 }
+  .req{margin:10px 0 0;padding:8px 12px;background:#fff8e6;border:1px solid #ffd591;border-radius:8px;font-size:13px;line-height:1.65;color:#8a5000}
+  .req b{color:#d46b08}
+  .req .lb{font-weight:700;color:#d46b08}
+  .disc{max-width:1480px;margin:8px auto 36px;padding:0 20px;font-size:12.5px;line-height:1.75;color:#8c8c8c}
+  .disc b{color:#5c5c5c}
+  .disc .warn{color:#ad6800}
 </style>
 </head>
 <body>
@@ -192,7 +198,7 @@ main{max-width:1560px;margin:0 auto;padding:18px 22px 60px}
   <div class="bar-in">
     <div class="hd">
       <div class="logo">招</div>
-      <div class="tt">招品图片集合页<span>全托表筛选 · 按任务ID聚合</span></div>
+      <div class="tt">男士Chino长裤招品合集-1130<span>全托表筛选 · 按任务ID聚合</span></div>
       <div class="stats">
         <div class="stat">品 <b id="s-prod">-</b></div>
         <div class="stat">图片 <b id="s-img">-</b></div>
@@ -220,9 +226,18 @@ main{max-width:1560px;margin:0 auto;padding:18px 22px 60px}
       <button class="act" id="copyall" title="复制当前筛选结果的全部任务ID，英文逗号分隔">复制ID清单</button>
       <div class="res">命中 <b id="s-hit">-</b> 个品 / <b id="s-himg">-</b> 张图</div>
     </div>
+    <div class="req"><span class="lb">绑定要求：</span>回严格同款：a. 新开款（回品的上新时间在招品任务首次提需时间之后） or 非大爆旺的旧款绑定 都可以生效权益；b. 无同款时回相似款，近15天加站。</div>
   </div>
 </header>
 <main><div class="grid" id="grid"></div><div class="empty" id="empty" style="display:none"><b>没有匹配的品</b>换个关键词或重置筛选试试</div></main>
+<footer class="disc">
+  <div style="margin-bottom:6px"><b>免责声明</b></div>
+  <div><b>使用范围：</b>本资料为个人经验分享，仅供内部学习与参考，严禁外传。</div>
+  <div><b>知识产权：</b>文中涉及的所有商品设计、外观、功能、品牌 Logo 及图案等，其知识产权均归原合法权利人所有，此处仅作行业热款与趋势分析参考，请安全开发款式。</div>
+  <div><b>侵权提示：</b>请勿直接套用、抄袭相关设计或未经授权使用他人 Logo。如需使用，请自行联系权利人获取授权。若因侵权引发法律纠纷，责任由使用者自行承担。</div>
+  <div style="margin-bottom:4px"><b>免责条款：</b>本资料仅供方向性参考，编者不对因使用本资料内容所产生的任何后果承担法律责任。</div>
+  <div class="warn"><b>品相说明：</b>部分品可能为其他长裤品相，并非全部为 Chino 长裤，请结合实物判断；如有同款，请同步对接运营确认。</div>
+</footer>
 
 <div class="mask" id="mask">
   <div class="panel" role="dialog" aria-modal="true">
@@ -326,7 +341,7 @@ main{max-width:1560px;margin:0 auto;padding:18px 22px 60px}
       art.className = 'card';
       art.innerHTML =
         '<div class="cover" data-open>'+
-          '<img src="data:image/webp;base64,'+cov.d+'" loading="lazy" decoding="async" alt="'+esc(p.task)+'">'+
+          '<img src="data:image/webp;base64,'+cov.d+'" alt="'+esc(p.task)+'">'+
           '<span class="badge'+(p.imgs.length===1?' one':'')+'">'+p.imgs.length+' 张</span>'+
           '<span class="hint">共 '+p.imgs.length+' 张 · 点击查看该品全部图片</span>'+
         '</div>'+
@@ -459,7 +474,7 @@ main{max-width:1560px;margin:0 auto;padding:18px 22px 60px}
   /* ---- controls ---- */
   var t;
   q.addEventListener('input', function(){ clearTimeout(t); t = setTimeout(apply, 130); });
-  [fSite, fGrp, fCnt, fSort].forEach(function(el){ el.addEventListener('change', apply); });
+  [fSite, fCnt, fSort].forEach(function(el){ el.addEventListener('change', apply); });
   $('#clr').addEventListener('click', function(){ q.value=''; apply(); q.focus(); });
   $('#copyall').addEventListener('click', function(){
     if (!cur.length) { toast('当前没有结果'); return; }
